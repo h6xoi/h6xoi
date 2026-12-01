@@ -30,7 +30,7 @@
   <img src="https://i.postimg.cc/j2jrNLKQ/Untitled161.png" width="480" alt="My picture">
 </p>
 
-Yo! I'm 6ix. You can call me 6, 6ix, or Six lwk anything works for me.</p>
+Yo! I'm 6ix !</p>
 I am an adult, so please interact accordingly if you're a minor.</p>
 I am owner of X-BØTS ! I am also Staffing in AG:C and PAW : )</p>
 I am a digital artist! I work with both human and furry art styles!</p>
@@ -53,10 +53,10 @@ I am a digital artist! I work with both human and furry art styles!</p>
   <img src="https://i.postimg.cc/j2jrNLKQ/Untitled161.png" width="480" alt="My picture">
 </p>
 
-I prefer being called Six or 6ix. Only my friends may use nicknames for me, so please avoid giving me any yourself.</br>
+Feel free to call me 6ix, Six or Rowan.</br>
 Additionally, please refrain from calling me my ex names</p>
 Feel free to C+H with me whenever you spot me alone!</br>
-  Don't be afraid to do so, though, as I'm usually off-tab anyway!</p>
+  Don't be afraid to do so, though, as I'm usually off-tab anyway.</p>
  Avoid asking for my supporter</br>
   Saying some nice stuff towards me such as compliments and then asking for supporter js makes it...so bad bro.</br>
   You get automatically ignored or sometimes hidden if I am on tab anyway.</p>
