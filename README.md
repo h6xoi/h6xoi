@@ -86,28 +86,6 @@ I have BPD, hypersexuality, narcissistic traits, depression, and anger issues, s
 </td>
 <td width="50%" valign="top">
 
-<details>
-<summary>coolest people</summary>
-<p align="center">
-  <img src="https://i.postimg.cc/j2jrNLKQ/Untitled161.png" width="480" alt="My picture">
-</p>
-
-<a href="https://github.com/nerdcoded">@nerdcoded</a> , <a href="https://github.com/77crescentmoon">@77crescentmoon</a> ,<a href="https://github.com/USERNAME">@arachnidace</a> </p>
-<a href="https://github.com/AndroidSentByCyberLife">@AndroidSentByCyberLife</a> ,<a href="https://github.com/dantestheonefr">@dantestheonefr</a> ,<a href="https://github.com/vintagecasino">@vintagecasino</a> ,<a href="https://github.com/heartrott">@heartrott</a>, <a href="https://github.com/snegvoy">@snegvoy</a> , <a href="https://github.com/hottestnerd">@hottestnerd</a> , <a href="https://github.com/brvteforce">@brvteforce</a> , <a href="https://github.com/PlaygroundColl">@PlaygroundColl</a> 
-
-<p align="center">
-  <img src="https://i.postimg.cc/9f2KZrYW/Untitled162.png" width="480" alt="My picture">
-</p>
-
-</details>
-
-</td>
-</tr>
-</table>
-
-</td>
-<td width="50%" valign="top">
-
 
 
 </div>
