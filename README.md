@@ -3,7 +3,7 @@
 <img align="left" src="https://i.postimg.cc/XN8dbPP2/IMG-1241.png" width="400">
 
 <div align="center">
-  <img src="https://i.postimg.cc/5t7cJf8Q/Untitled160-20261014122556.png" width="250" alt="6ix">
+  <img src="https://i.postimg.cc/5t7cJf8Q/Untitled160-20261014122556.png" width="230" alt="6ix">
 </div>
 <div align="center">
 </p>
