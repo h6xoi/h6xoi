@@ -20,7 +20,7 @@
 ︵︵Feel free to C+H with me whenever you spot me alone!</p>
 ◡◡ ﹒Feel free to whisper me if you need anything, or simply leave a message in my Atabook if I don't respond to your whispers.</p>
 .𖥔 ⸝⸝ I block or hide freely if I feel uncomfortable.</p>
-◡◡ ﹒I tend to speak dryly and rarely speak excitedly.</p>
+◡◡ ﹒I tend to speak dryly and rarely speak excitedly.
 If you're unsure about my tone, feel free to ask, as I tend to be very... sarcastic.</p>
 ︵︵Avoid trying to contact me if you're a former friend or have been hidden/blocked by me.
 please respect that boundary.</p>
