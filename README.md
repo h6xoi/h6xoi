@@ -11,6 +11,8 @@
   <img src="https://i.postimg.cc/JhK6XKh6/1pbhmm5.png" width="35" alt="Image 1">
   <img src="https://i.postimg.cc/8cftqSbG/kkhv6zq.png" width="35" alt="Image 2">
   <img src="https://i.postimg.cc/3ryhK0Sk/fsz3s6x.png" width="35" alt="Image 3">
+  <img src="https://i.postimg.cc/nL4fKVdy/5ks1drt-heart.png" width="35" alt="Image 4">
+  <img src="https://i.postimg.cc/fTpG6Spx/sk5t162-heart.png" width="35" alt="Image 5">
 </p>
 
 <div align="left">
